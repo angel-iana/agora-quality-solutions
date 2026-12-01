@@ -103,9 +103,8 @@ h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); }
 .field-card h3 { font-size: 1.1rem; margin-bottom: .2rem; }
 .field-industries { font-size: .82rem; text-transform: uppercase; letter-spacing: .06em; color: var(--red); font-weight: 600; margin: 0 0 .7rem; }
 .field-card > p { color: var(--ink-soft); font-size: .93rem; margin: 0 0 .9rem; }
-.field-bodies { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .8rem; }
+.field-bodies { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: auto; }
 .field-bodies span { background: var(--paper-alt); border: 1px solid var(--border); border-radius: 999px; padding: .15rem .7rem; font-size: .8rem; font-weight: 600; }
-.field-card .field-examples { font-size: .86rem; color: var(--ink); margin: auto 0 0; border-left: 3px solid var(--red); padding-left: .7rem; }
 
 /* Contact */
 .contact-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 320px)); gap: 1.2rem; }
