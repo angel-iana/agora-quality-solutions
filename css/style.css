@@ -60,7 +60,7 @@ h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); }
 /* About */
 .about-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 3rem; align-items: start; }
 .about-text p { color: var(--ink-soft); font-size: 1.05rem; margin-top: 0; }
-.about-img { width: 100%; border-radius: var(--radius); margin-bottom: 1.2rem; }
+.about-img { width: 100%; max-width: 360px; aspect-ratio: 1/1; object-fit: cover; border-radius: var(--radius); margin: 0 auto 1.2rem; }
 .about-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; }
 .stat { background: var(--paper-alt); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem .6rem; text-align: center; }
 .stat-num { display: block; font-size: 1.9rem; font-weight: 700; color: var(--red); }
